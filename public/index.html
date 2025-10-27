@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard em Tempo Real</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js" defer></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        text-align: center;
+        margin-top: 50px;
+      }
+      .card {
+        background: white;
+        width: 300px;
+        margin: 10px auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        color: #333;
+      }
+      p {
+        font-size: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>📊 Dashboard em Tempo Real</h1>
+
+    <div class="card">
+      <h2>Usuários Conectados</h2>
+      <p id="usersCount">0</p>
+    </div>
+
+    <div class="card">
+      <h2>Room Mais Popular</h2>
+      <p id="popularRoom">-</p>
+    </div>
+
+    <div class="card">
+      <h2>Rooms Ativas</h2>
+      <div id="roomsList">Nenhuma room ativa</div>
+    </div>
+
+    <div class="card">
+      <h2>Entrar em uma Room</h2>
+      <input id="roomInput" placeholder="Nome da Room" />
+      <button id="joinBtn">Entrar</button>
+    </div>
+  </body>
+</html>
